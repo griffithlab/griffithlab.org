@@ -56,7 +56,6 @@ In addition to our basic and clinical research interests, we are also passionate
 
   image="/assets/img/research/ctDNA_micropanel_overview.jpg"
 
-  image_width="380"
 %}
 
 {% include project
@@ -72,7 +71,6 @@ In addition to our basic and clinical research interests, we are also passionate
 
   image="/assets/img/research/ERpos_prognostic_mutations.jpg"
 
-  image_width="600"
 %}
 
 <h2 data-magellan-destination="Liver_cancer_genomics">Liver cancer genomics</h2>
@@ -91,7 +89,6 @@ In addition to our basic and clinical research interests, we are also passionate
 
   image="/assets/img/research/noncirrhotic_HCC_landscape.jpg"
 
-  image_width="500"
 %}
 
 {% include project
@@ -247,7 +244,6 @@ In addition to our basic and clinical research interests, we are also passionate
 
   image="/assets/img/research/bladder_ICB_IFNg_graphical_abstract.jpg"
 
-  image_width="500"
 %}
 
 {% include project
@@ -350,7 +346,6 @@ In addition to our basic and clinical research interests, we are also passionate
 
   image="/assets/img/research/brain_tumor_multisector.jpg"
 
-  image_width="800"
 %}
 
 <h2 data-magellan-destination="Personalized_neoantigen_vaccine_clinical_trials">Personalized neoantigen vaccine clinical trials</h2>
@@ -562,6 +557,8 @@ Neoadjuvant and Adjuvant Pembrolizumab in Resectable Locally Advanced, Human Pap
   pmid2="42592377"
 
   image="/assets/img/research/DGIdb_CIViC_MCP_LLM.jpg"
+
+  image_tall="true"
 %}
 
 {% include project

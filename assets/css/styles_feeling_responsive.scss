@@ -52,3 +52,23 @@ sitemap:
 .small-gap{
   margin-bottom: 0.25rem;
 }
+/* Research project figures (_includes/project).
+   Default: fit within the content width and a 500px height cap, keeping aspect ratio.
+   With ~970px content width this makes wide images full width, and square images ~half width.
+   Tall (portrait) images opt out of the height cap and are limited to half width instead. */
+.project-image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 500px;
+  margin: 0 auto 1rem;
+}
+.project-image-tall {
+  max-height: none;
+}
+@media #{$medium-up} {
+  .project-image-tall {
+    max-width: 50%;
+  }
+}

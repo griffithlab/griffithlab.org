@@ -8,7 +8,7 @@
   <div class="row">
     <div class="large-12 columns">
         {% if include.image %}
-           <img src="{{ include.image }}"{% if include.image_width %} width="{{ include.image_width }}"{% endif %}>
+           <img class="project-image{% if include.image_tall %} project-image-tall{% endif %}" src="{{ include.image }}" alt="{{ include.title }}">
         {% endif %}
     </div>
   </div>
