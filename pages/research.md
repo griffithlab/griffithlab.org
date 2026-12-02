@@ -55,6 +55,8 @@ In addition to our basic and clinical research interests, we are also passionate
   pmid="36273232"
 
   image="/assets/img/research/ctDNA_micropanel_overview.jpg"
+
+  image_width="380"
 %}
 
 {% include project
@@ -88,6 +90,8 @@ In addition to our basic and clinical research interests, we are also passionate
   pmid="35568002"
 
   image="/assets/img/research/noncirrhotic_HCC_landscape.jpg"
+
+  image_width="500"
 %}
 
 {% include project
@@ -152,7 +156,7 @@ In addition to our basic and clinical research interests, we are also passionate
 
   pmid2="37910143"
 
-  image="/assets/img/research/Hodgkin_mutational_landscape.jpg"
+  image="/assets/img/research/Hodgkin_scRNA_fig3.jpg"
 %}
 
 {% include project
@@ -242,6 +246,8 @@ In addition to our basic and clinical research interests, we are also passionate
   pmid="37810214"
 
   image="/assets/img/research/bladder_ICB_IFNg_graphical_abstract.jpg"
+
+  image_width="500"
 %}
 
 {% include project
@@ -267,7 +273,7 @@ In addition to our basic and clinical research interests, we are also passionate
 
   pmid="31390566"
 
-  image="/assets/img/research/Kras_ER_mammary_model.jpg"
+  image="/assets/img/research/Kras_ER_mammary_graphical_abstract.jpg"
 %}
 
 {% include project
@@ -343,6 +349,8 @@ In addition to our basic and clinical research interests, we are also passionate
   pmid="34610950"
 
   image="/assets/img/research/brain_tumor_multisector.jpg"
+
+  image_width="800"
 %}
 
 <h2 data-magellan-destination="Personalized_neoantigen_vaccine_clinical_trials">Personalized neoantigen vaccine clinical trials</h2>
@@ -482,7 +490,7 @@ Neoadjuvant and Adjuvant Pembrolizumab in Resectable Locally Advanced, Human Pap
 
   team="Susanna Kiwala, Adam Coffman, Joshua McMichael, Lars Schimmelpfennig, Kelsy Cotto, Sharon Freshour, Alex Wagner, Yang-Yang Feng, Greg Spies, Amber Wollam, Nick Spies, Ben Ainscough, Zachary Skidmore, Katie Campbell, Kilannin Krysiak, Deng Pan, Jason Walker"
 
-  image="/assets/img/software/dgidb_screenshot.png"
+  image="/assets/img/research/DGIdb_2026_graphical_abstract.jpg"
 
   citation="Cannon et al. 2026. DGIdb in 2026: an interoperable resource for the druggable genome. Nucleic Acids Research."
 
@@ -539,31 +547,21 @@ Neoadjuvant and Adjuvant Pembrolizumab in Resectable Locally Advanced, Human Pap
 <a name="AI_and_machine_learning"></a>
 
 {% include project
-  title="Searching the druggable genome using large language models"
+  title="Connecting large language models to DGIdb and CIViC with the Model Context Protocol"
 
-  description="DGIdb provides an integrated resource for discovering and contextualizing drug-gene interactions, but it is accessed through structured web interfaces and API calls that require users to translate natural-language questions into database-specific queries. To allow DGIdb to be used through natural language, we developed the DGIdb Model Context Protocol (MCP) server, which gives large language models (LLMs) access to up-to-date information through the DGIdb API. We showed that the MCP server improves an LLM's ability to answer questions requiring accurate, current biomedical knowledge drawn from structured external resources. The server is openly available and can be used through the Claude desktop app."
+  description="Knowledgebases like DGIdb and CIViC are accessed through structured web interfaces and API calls that require users to translate natural-language questions into database-specific queries, while large language models (LLMs) offer a natural-language interface but cannot guarantee coverage of specialized, rapidly updated resources from pretraining alone. To bridge this gap, we developed Model Context Protocol (MCP) servers for DGIdb and CIViC that let LLMs query each resource's API directly, so users can ask complex questions about drug-gene interactions and rapidly summarize expertly curated cancer variant interpretations. The DGIdb MCP server improved an LLM's ability to answer questions requiring accurate, current biomedical knowledge, and in benchmarking the CIViC MCP server improved the accuracy of clinical significance retrieval while avoiding the much greater latency of web-browsing agents. Both servers are openly available and can be used through the Claude desktop app, and an MCP-supported chatbot is available to CIViC users at civicdb.org/mcp-chat."
 
-  team="Lars Schimmelpfennig, Joshua McMichael, Adam Coffman, Susanna Kiwala, Kilannin Krysiak, Alex Wagner"
+  team="Lars Schimmelpfennig, Joshua McMichael, Adam Coffman, Susanna Kiwala, Kilannin Krysiak, Mariam Khanfar, Jennie Yao, Jason Saliba, Arpad Danos, Alex Wagner"
 
   citation="Schimmelpfennig et al. 2026. Searching the druggable genome using large language models. Bioinformatics. 42(9):btag632."
 
   pmid="42631692"
 
+  citation2="Schimmelpfennig et al. 2026. CIViC MCP: integrating large language models with the Clinical Interpretations of Variants in Cancer. Bioinformatics Advances. 6(1):vbag209."
+
+  pmid2="42592377"
+
   image="/assets/img/research/DGIdb_CIViC_MCP_LLM.jpg"
-%}
-
-{% include project
-  title="CIViC MCP: integrating large language models with the Clinical Interpretations of Variants in Cancer"
-
-  description="Large language models (LLMs) offer a natural-language interface for discovering and summarizing curated oncology knowledge, but cannot guarantee coverage of specialized, rapidly updated resources like CIViC from pretraining alone. We developed the CIViC Model Context Protocol (MCP) server, which lets LLMs query the CIViC API directly so that users can ask complex questions and rapidly summarize expertly curated cancer variant interpretations. In benchmarking, the server improved the accuracy of clinical significance retrieval while avoiding the much greater latency of web-browsing agents. The server can be used through the Claude desktop app or hosted locally, and an MCP-supported chatbot is available to CIViC users at civicdb.org/mcp-chat."
-
-  team="Lars Schimmelpfennig, Joshua McMichael, Adam Coffman, Mariam Khanfar, Jennie Yao, Jason Saliba, Arpad Danos, Susanna Kiwala, Alex Wagner"
-
-  citation="Schimmelpfennig et al. 2026. CIViC MCP: integrating large language models with the Clinical Interpretations of Variants in Cancer. Bioinformatics Advances. 6(1):vbag209."
-
-  pmid="42592377"
-
-  image="/assets/img/research/CIViC_MCP_workflow.jpg"
 %}
 
 {% include project
