@@ -12,18 +12,18 @@ header:
 <div data-magellan-expedition="fixed">
   <ul class="sub-nav">
     <li data-magellan-arrival="Overview"><a href="#Overview">Overview</a></li>
+    <li data-magellan-arrival="AI_and_machine_learning"><a href="#AI_and_machine_learning">AI/ML</a></li>
     <li data-magellan-arrival="Breast_cancer_genomics"><a href="#Breast_cancer_genomics">Breast cancer</a></li>
+    <li data-magellan-arrival="Cancer_models"><a href="#Cancer_models">Cancer models</a></li>
+    <li data-magellan-arrival="Head_and_neck_cancer_genomics"><a href="#Head_and_neck_cancer_genomics">Head and neck</a></li>
+    <li data-magellan-arrival="Immunogenomics"><a href="#Immunogenomics">Immunogenomics</a></li>
     <li data-magellan-arrival="Liver_cancer_genomics"><a href="#Liver_cancer_genomics">Liver cancer</a></li>
     <li data-magellan-arrival="Lung_cancer_genomics"><a href="#Lung_cancer_genomics">Lung cancer</a></li>
     <li data-magellan-arrival="Lymphoma_genomics"><a href="#Lymphoma_genomics">Lymphoma</a></li>
-    <li data-magellan-arrival="Head_and_neck_cancer_genomics"><a href="#Head_and_neck_cancer_genomics">Head and neck</a></li>
-    <li data-magellan-arrival="Cancer_models"><a href="#Cancer_models">Cancer models</a></li>
-    <li data-magellan-arrival="Immunogenomics"><a href="#Immunogenomics">Immunogenomics</a></li>
-    <li data-magellan-arrival="Personalized_neoantigen_vaccine_clinical_trials"><a href="#Personalized_neoantigen_vaccine_clinical_trials">Vaccine trials</a></li>
-    <li data-magellan-arrival="Targeted_therapy_clinical_trials"><a href="#Targeted_therapy_clinical_trials">Targeted therapy trials</a></li>
-    <li data-magellan-arrival="Variant_interpretation"><a href="#Variant_interpretation">Variant interpretation</a></li>
     <li data-magellan-arrival="Precision_medicine"><a href="#Precision_medicine">Precision medicine</a></li>
-    <li data-magellan-arrival="AI_and_machine_learning"><a href="#AI_and_machine_learning">AI/ML</a></li>
+    <li data-magellan-arrival="Targeted_therapy_clinical_trials"><a href="#Targeted_therapy_clinical_trials">Targeted therapy trials</a></li>
+    <li data-magellan-arrival="Personalized_neoantigen_vaccine_clinical_trials"><a href="#Personalized_neoantigen_vaccine_clinical_trials">Vaccine trials</a></li>
+    <li data-magellan-arrival="Variant_interpretation"><a href="#Variant_interpretation">Variant interpretation</a></li>
   </ul>
 </div>
 
@@ -39,6 +39,45 @@ The group is engaged in a large number of tumor sequencing projects for breast, 
 Immunogenomics has become a major focus of the lab. We develop tools for the identification and prioritization of tumor neoantigens ([pVACtools](http://pvactools.org)) and apply them to the design of personalized neoantigen vaccines, several of which have now been evaluated in clinical trials. We are also extending our genomic and immunogenomic approaches to spontaneous cancers in companion animals as models of human disease, and integrating our knowledgebases with large language models and other AI methods to make curated cancer knowledge easier to access and apply.
 
 In addition to our basic and clinical research interests, we are also passionate about the scholarship of teaching and learning. We have made substantial contributions to the training and education of tomorrow's bioinformaticians through our involvement in [CBW](https://bioinformatics.ca/), [CSHL](https://meetings.cshl.edu/courses.aspx?course=C-SEQTEC) workshops and the [BioStars](https://www.biostars.org/) forum. We have developed online courses for [RNA sequence analysis](http://rnabio.org), [Genomic Visualization in R](http://genviz.org), and [precision/personalized medicine bioinformatics](http://pmbio.org).
+
+<h2 data-magellan-destination="AI_and_machine_learning">AI and machine learning</h2>
+<a name="AI_and_machine_learning"></a>
+
+{% include project
+  title="Connecting large language models to DGIdb and CIViC with the Model Context Protocol"
+
+  description="Knowledgebases like DGIdb and CIViC are accessed through structured web interfaces and API calls that require users to translate natural-language questions into database-specific queries, while large language models (LLMs) offer a natural-language interface but cannot guarantee coverage of specialized, rapidly updated resources from pretraining alone. To bridge this gap, we developed Model Context Protocol (MCP) servers for DGIdb and CIViC that let LLMs query each resource's API directly, so users can ask complex questions about drug-gene interactions and rapidly summarize expertly curated cancer variant interpretations. The DGIdb MCP server improved an LLM's ability to answer questions requiring accurate, current biomedical knowledge, and in benchmarking the CIViC MCP server improved the accuracy of clinical significance retrieval while avoiding the much greater latency of web-browsing agents. Both servers are openly available and can be used through the Claude desktop app, and an MCP-supported chatbot is available to CIViC users at civicdb.org/mcp-chat."
+
+  team="Lars Schimmelpfennig, Joshua McMichael, Adam Coffman, Susanna Kiwala, Kilannin Krysiak, Mariam Khanfar, Jennie Yao, Jason Saliba, Arpad Danos, Alex Wagner"
+
+  citation="Schimmelpfennig et al. 2026. Searching the druggable genome using large language models. Bioinformatics. 42(9):btag632."
+
+  pmid="42631692"
+
+  citation2="Schimmelpfennig et al. 2026. CIViC MCP: integrating large language models with the Clinical Interpretations of Variants in Cancer. Bioinformatics Advances. 6(1):vbag209."
+
+  pmid2="42592377"
+
+  image="/assets/img/research/DGIdb_CIViC_MCP_LLM.jpg"
+
+  image_tall="true"
+%}
+
+{% include project
+  title="A deep learning approach to automate refinement of somatic variant calling"
+
+  description="Accurate identification of somatic variants is essential for cancer genomic analysis, and manual review of automated variant calls is typically required as a final refinement step. However, manual refinement is time-consuming, costly, poorly standardized, and non-reproducible. We first published a standard operating procedure for manual somatic variant refinement, and then systematized the process using a deep learning model (DeepSVR) trained on 41,000 manually reviewed variants from 440 sequencing cases. The model accurately recapitulated manual refinement labels in three independent test sets and accurately predicted somatic variants confirmed by orthogonal validation sequencing, while reducing bias for variants otherwise subject to high inter-reviewer variability."
+
+  team="Ben Ainscough, Erica Barnell, Katie Campbell, Kilannin Krysiak, Lana Sheta, Shahil Pema, Alina Schmidt, Miller Richters, Kelsy Cotto, Arpad Danos, Cody Ramirez, Zachary Skidmore, Nick Spies, Jasreet Hundal, Malik Sediqzad, Jason Kunisaki, Felicia Gomez, Lee Trani, Matthew Matlock, Alex Wagner"
+
+  citation="Ainscough, Barnell et al. 2018. A deep learning approach to automate refinement of somatic variant calling from cancer sequencing data. Nature Genetics. 50(12):1735-1743."
+
+  pmid="30397337"
+
+  citation2="Barnell et al. 2019. Standard operating procedure for somatic variant refinement of sequencing data with paired tumor and normal samples. Genetics in Medicine. 21(4):972-981."
+
+  pmid2="30287923"
+%}
 
 <h2 data-magellan-destination="Breast_cancer_genomics">Breast cancer genomics</h2>
 <a name="Breast_cancer_genomics"></a>
@@ -70,6 +109,180 @@ In addition to our basic and clinical research interests, we are also passionate
   pmid="30181556"
 
   image="/assets/img/research/ERpos_prognostic_mutations.jpg"
+
+%}
+
+<h2 data-magellan-destination="Cancer_models">Cancer models</h2>
+<a name="Cancer_models"></a>
+
+{% include project
+  title="Genomics of feline oral squamous cell carcinoma as a model of human head and neck cancer"
+
+  description="Feline oral squamous cell carcinoma (FOSCC) is the most common oral cancer in cats and has been proposed as a spontaneous model of human head and neck squamous cell carcinoma (HNSCC) because of its similar biology, treatment course, and outcome. In collaboration with veterinary oncologists, we adapted the McDonnell Genome Institute's cancer genomics pipelines (the Genome Modeling System) to the feline genome. An initial exome and transcriptome study of six cats identified somatic mutations in TP53, KAT2B, and ARID1A and gene expression changes resembling human oral SCC, and a virome sequencing study found no consistent viral cause. In a larger exome study of 36 tumors, TP53 was mutated in 71% of cases and recurrent copy number changes affected CDKN2A, PTEN, and MYC. Despite a very low tumor mutational burden, the genomic landscape of FOSCC parallels HPV-negative HNSCC."
+
+  team="Zachary Skidmore, Bryan Fisk"
+
+  citation="Chu et al. 2026. Whole Exome Sequencing of Feline Oral Squamous Cell Carcinoma Reveals Genomic Parallels With Human Head and Neck Squamous Cell Carcinoma. Veterinary and Comparative Oncology. 24(2):300-312."
+
+  pmid="41725028"
+
+  citation2="Rodney et al. 2023. Genomic landscape and gene expression profiles of feline oral squamous cell carcinoma. Frontiers in Veterinary Science. 10:1079019."
+
+  pmid2="37266381"
+
+  citation3="Chu et al. 2020. A virome sequencing approach to feline oral squamous cell carcinoma to evaluate viral causative factors. Veterinary Microbiology. 240:108491."
+
+  pmid3="31902496"
+
+  image="/assets/img/research/FOSCC_vs_HNSCC_pathways.jpg"
+%}
+
+{% include project
+  title="Single-cell T-cell receptor repertoire profiling in dogs"
+
+  description="Spontaneous cancers in companion dogs are robust models of human disease, but tracking tumor-specific immune responses in these models requires species-specific reagents for single-cell T-cell receptor sequencing (scTCRseq). We developed and demonstrated dog-specific scTCRseq integrated with single-cell RNA sequencing using peripheral blood or lymph node samples from five healthy dogs, two dogs with T-cell lymphoma, and four dogs with melanoma. Across 77,809 V(D)J-expressing cells we observed nearly all known functional TCR alpha and beta gene segments, and found evidence supporting re-annotation of several segments previously considered pseudogenes. Healthy dogs had highly diverse repertoires, T-cell lymphomas had clonal repertoires, and vaccine-treated melanoma dogs were dominated by a few highly abundant clonotypes, predominantly activated CD8+ T cells that may represent anti-tumor T-cell populations. This approach enables immune monitoring in canine cancer immunotherapy studies."
+
+  team="My Hoang, Zachary Skidmore, Bryan Fisk"
+
+  citation="Hoang et al. 2024. Single-cell T-cell receptor repertoire profiling in dogs. Communications Biology. 7(1):484."
+
+  pmid="38649520"
+
+  image="/assets/img/research/dog_TCR_enrichment.jpg"
+%}
+
+{% include project
+  title="Endothelial cells are a key target of IFN-gamma during immune checkpoint blockade in a mouse model of bladder cancer"
+
+  description="To explore mechanisms of response to combined PD-1/CTLA-4 immune checkpoint blockade (ICB) in individual cell types, we generated single-cell RNA sequencing data from a mouse model of invasive urothelial carcinoma under three conditions: untreated tumors, treated tumors, and tumors treated after CD4+ T-cell depletion. Tumor cells were identified by detection of somatic variants and other cell types were classified computationally. Gene set enrichment analysis revealed that endothelial cells were enriched for upregulated IFN-gamma response genes in treated tumors, and functional experiments showed that knocking out IFN-gamma receptor 1 in endothelial cells inhibited treatment response. These results indicate that IFN-gamma signaling in endothelial cells is a key mediator of ICB-induced anti-tumor activity."
+
+  team="Sharon Freshour, Bryan Fisk, Matthew Mosior, Zachary Skidmore"
+
+  citation="Freshour et al. 2023. Endothelial cells are a key target of IFN-g during response to combined PD-1/CTLA-4 ICB treatment in a mouse model of bladder cancer. iScience. 26(10):107937."
+
+  pmid="37810214"
+
+  image="/assets/img/research/bladder_ICB_IFNg_graphical_abstract.jpg"
+
+%}
+
+{% include project
+  title="Genomic landscape of canine appendicular osteosarcoma"
+
+  description="Osteosarcoma is rare in children but is one of the most common cancers in adult large-breed dogs. We adapted an automated whole genome, exome, and RNA sequencing pipeline for use in dogs and comprehensively evaluated both the primary and pulmonary metastatic tumors from two dogs with appendicular osteosarcoma. Chromosomal lesions were the most common type of mutation, and copy-number-neutral loss of heterozygosity of mutant TP53 was the most significant driver event. The mutational landscape varied substantially between dogs but was similar within each patient. As in human osteosarcoma, canine tumors were characterized by loss of cell cycle checkpoint integrity and DNA damage response pathways, supporting mutational profiling of individual patients prior to targeted therapy."
+
+  team="Zachary Skidmore, Jason Kunisaki, Jason Walker"
+
+  citation="Chu et al. 2021. Unraveling the chaotic genomic landscape of primary and metastatic canine appendicular osteosarcoma with current sequencing technologies and bioinformatic approaches. PLoS One. 16(2):e0246443."
+
+  pmid="33556121"
+%}
+
+{% include project
+  title="A spontaneous aggressive ER+ mammary tumor model driven by Kras activation"
+
+  description="The NRL-PRL mouse model, defined by mammary-selective expression of transgenic rat prolactin, develops spontaneous ER+ mammary tumors, mimicking the association between elevated prolactin and risk of ER+ breast cancer in postmenopausal women. Whole-genome and exome sequencing of end-stage tumors revealed canonical activating mutations and copy number amplifications of Kras, and activating Ras alterations were confirmed in 79% of tumors in an extension cohort. Transcriptome analyses across the course of tumorigenesis revealed marked Ras-associated changes in established tumors compared with preneoplastic tissue, affecting mitosis, cell adhesion, invasion, and the surrounding tumor environment. These analyses suggest that prolactin creates a selective bottleneck for spontaneous Ras-driven tumors that may model a subset of aggressive clinical ER+ breast cancers."
+
+  team="Katie Campbell, Erica Barnell, Zachary Skidmore, Kilannin Krysiak"
+
+  citation="Campbell et al. 2019. A Spontaneous Aggressive ERα+ Mammary Tumor Model Is Driven by Kras Activation. Cell Reports. 28(6):1526-1537.e4."
+
+  pmid="31390566"
+
+  image="/assets/img/research/Kras_ER_mammary_graphical_abstract.jpg"
+%}
+
+{% include project
+  title="Genomic analysis of the Stat1-/- mouse model of ER+ breast cancer"
+
+  description="ER+ luminal tumors are the most frequent subtype of breast cancer. Stat1−/− mice develop mammary tumors that closely resemble this cancer subtype. To identify transforming events that contribute to tumorigenesis, we performed whole genome sequencing of Stat1−/− primary mammary tumors and matched normal tissues. This investigation identified somatic truncating mutations affecting the prolactin receptor (Prlr) in all tumor samples. Targeted sequencing confirmed the presence of these mutations in precancerous lesions, indicating this is an early event in tumorigenesis. Functional evaluation showed that co-expression of truncated and wild-type Prlr led to aberrant Stat3 and Stat5 activation downstream of the receptor, cellular transformation in vitro and tumor formation in vivo."
+
+  team="Kilannin Krysiak, Zachary Skidmore, Jasreet Hundal, Lee Trani"
+
+  image="/assets/img/research/Stat1_slider_image.png"
+
+  citation="Griffith, Chan et al. 2016. Cell Reports. 17(1):249-60."
+
+  pmid="27681435"
+%}
+
+<h2 data-magellan-destination="Head_and_neck_cancer_genomics">Head and neck cancer genomics</h2>
+<a name="Head_and_neck_cancer_genomics"></a>
+
+{% include project
+  title="Oral cavity squamous cell carcinoma xenografts"
+
+  description="Comprehensive genomic analysis was performed on patient derived xenografts for oral squamous cell carcinomas (OSCC). We found PDX samples were largely correlative with the primary tumors from which they were derived. PDX models were able to retain the heterogeneous mutational landscape and clonal architecture of tumors. Somatic differences between the PDX and corresponding OSCC primary samples consisted primarily of low-frequency mutations, making these xenografts ideal models for exploring OSCC tumor biology."
+
+  team="Katie Campbell, Zachary Skidmore, Erica Barnell"
+
+  image="/assets/img/research/oscc_pdx_graphical_abstract.png"
+
+  citation="Campbell, Lin T, Zolkind P, et al. Oral Cavity Squamous Cell Carcinoma Xenografts Retain Complex Genotypes and Intertumor Molecular Heterogeneity. Cell Rep. 2018 Aug 21;24(8):2167-2178."
+
+  pmid="30134176"
+
+%}
+
+<h2 data-magellan-destination="Immunogenomics">Immunogenomics</h2>
+<a name="Immunogenomics"></a>
+
+{% include project
+  title="Neoantigen characterization and personalized cancer vaccine design"
+
+  description="In support of numerous clinical trials, we create and apply immunogenomics tools to help predict response to checkpoint blockade therapies and design personalized cancer vaccines. Our pVACtools suite provides an end-to-end solution for neoantigen characterization: identifying altered peptides arising from point mutations, insertions and deletions, gene fusions, and splicing alterations; predicting peptide:MHC binding with an ensemble of class I and II algorithms; prioritizing candidates using expression, clonality, and other features; and supporting the design of DNA, mRNA, and synthetic long peptide vaccines. We have shown that accounting for proximal (nearby) germline and somatic variants improves neoantigen prediction, and developed pVACview, an interactive tool that lets researchers and clinicians efficiently review, prioritize, and select neoantigen candidates. The latest release, pVACtools v6, adds peptide presentation and immunogenicity scoring, reference proteome similarity checks, new tools for splicing-derived and noncanonical neoantigens, improved vector vaccine design, and support for many non-human species."
+
+  team="Susanna Kiwala, My Hoang, Huiming Xia, Evelyn Schmidt, Miller Richters, Luke Hendrickson, Kelsy Cotto, Zachary Skidmore, Kartik Singhal, Jennie Yao, Mariam Khanfar, Isabel Risch, Joshua McMichael, Jasreet Hundal, Katie Campbell, Yang-Yang Feng, Connor Liu, Aaron Graubert, Amber Wollam, Jason Walker"
+
+  image="/assets/img/research/immunogenomics.png"
+
+  citation="Hoang et al. 2026. pVACtools v6: A comprehensive suite for neoantigen prediction, visualization, and therapy design. arXiv:2606.26659."
+
+  pmid="42396206"
+
+  citation2="Xia et al. 2024. pVACview: an interactive visualization tool for efficient neoantigen prioritization and selection. Genome Medicine. 16(1):132."
+
+  pmid2="39538339"
+
+  citation3="Hundal, Kiwala et al. 2020. pVACtools: A Computational Toolkit to Identify and Visualize Cancer Neoantigens. Cancer Immunology Research. 8(3):409-420."
+
+  pmid3="31907209"
+
+  citation4="Hundal et al. 2019. Accounting for proximal variants improves neoantigen prediction. Nature Genetics. 51(1):175-179."
+
+  pmid4="30510237"
+
+  citation5="Hundal et al. 2016. pVAC-Seq: A genome-guided in silico approach to identifying tumor neoantigens. Genome Medicine. 8(1):11."
+
+  pmid5="26825632"
+%}
+
+{% include project
+  title="Computational prediction of MHC anchor locations guides neoantigen identification and prioritization"
+
+  description="Most neoantigens arise from single-nucleotide variants, so differences between mutant and wild-type peptides are subtle. A potentially underappreciated factor in neoantigen prediction is where the mutation falls relative to the anchor positions that bind the peptide to a patient's specific MHC molecules: some positions are presented to the T-cell receptor for recognition while others anchor the peptide to the MHC. We computationally predicted anchor positions for different peptide lengths across 328 common HLA alleles and identified distinct anchoring patterns among them. Analysis of 923 tumor samples showed that 6 to 38% of neoantigen candidates are potentially misclassified and can be rescued using allele-specific anchor knowledge. Anchor predictions were supported by protein crystallography structures and experimentally validated with peptide-MHC stability and competition binding assays, and have been incorporated into pVACtools to improve neoantigen selection for clinical studies."
+
+  team="Huiming Xia, Joshua McMichael, Miller Richters, Anamika Basu, Cody Ramirez, Kelsy Cotto, Sharon Freshour, Jasreet Hundal, Susanna Kiwala"
+
+  citation="Xia, McMichael et al. 2023. Computational prediction of MHC anchor locations guides neoantigen identification and prioritization. Science Immunology. 8(82):eabg2200."
+
+  pmid="37027480"
+
+  image="/assets/img/research/MHC_anchor_scenarios.jpg"
+%}
+
+{% include project
+  title="Genomic and immunologic diversity of malignant brain tumors through multisector analysis"
+
+  description="Targeted and immune-based therapies have shown limited efficacy against primary brain malignancies such as glioblastoma, and intratumoral heterogeneity is implicated in treatment resistance. To understand whether this diversity is also present in brain metastases, and how it shapes the local immune microenvironment, we profiled 93 spatially distinct regions from 30 malignant brain tumors using whole-exome, RNA, and T-cell receptor sequencing. Gliomas showed significantly greater spatial heterogeneity of genomic alterations and neoantigens than brain metastases, and this diversity was mirrored in the distribution of T-cell clones, with some gliomas harboring highly expanded but spatially restricted clonotypes. These results highlight the importance of multisector analysis for the design of targeted and immune-based therapies, including neoantigen vaccines, against intracranial malignancies."
+
+  team="Miller Richters, Zachary Skidmore, Bryan Fisk"
+
+  citation="Schaettler et al. 2022. Characterization of the Genomic and Immunologic Diversity of Malignant Brain Tumors through Multisector Analysis. Cancer Discovery. 12(1):154-171."
+
+  pmid="34610950"
+
+  image="/assets/img/research/brain_tumor_multisector.jpg"
 
 %}
 
@@ -174,307 +387,6 @@ In addition to our basic and clinical research interests, we are also passionate
   pmid2="28064239"
 %}
 
-<h2 data-magellan-destination="Head_and_neck_cancer_genomics">Head and neck cancer genomics</h2>
-<a name="Head_and_neck_cancer_genomics"></a>
-
-{% include project
-  title="Oral cavity squamous cell carcinoma xenografts"
-
-  description="Comprehensive genomic analysis was performed on patient derived xenografts for oral squamous cell carcinomas (OSCC). We found PDX samples were largely correlative with the primary tumors from which they were derived. PDX models were able to retain the heterogeneous mutational landscape and clonal architecture of tumors. Somatic differences between the PDX and corresponding OSCC primary samples consisted primarily of low-frequency mutations, making these xenografts ideal models for exploring OSCC tumor biology."
-
-  team="Katie Campbell, Zachary Skidmore, Erica Barnell"
-
-  image="/assets/img/research/oscc_pdx_graphical_abstract.png"
-
-  citation="Campbell, Lin T, Zolkind P, et al. Oral Cavity Squamous Cell Carcinoma Xenografts Retain Complex Genotypes and Intertumor Molecular Heterogeneity. Cell Rep. 2018 Aug 21;24(8):2167-2178."
-
-  pmid="30134176"
-
-%}
-
-<h2 data-magellan-destination="Cancer_models">Cancer models</h2>
-<a name="Cancer_models"></a>
-
-{% include project
-  title="Genomics of feline oral squamous cell carcinoma as a model of human head and neck cancer"
-
-  description="Feline oral squamous cell carcinoma (FOSCC) is the most common oral cancer in cats and has been proposed as a spontaneous model of human head and neck squamous cell carcinoma (HNSCC) because of its similar biology, treatment course, and outcome. In collaboration with veterinary oncologists, we adapted the McDonnell Genome Institute's cancer genomics pipelines (the Genome Modeling System) to the feline genome. An initial exome and transcriptome study of six cats identified somatic mutations in TP53, KAT2B, and ARID1A and gene expression changes resembling human oral SCC, and a virome sequencing study found no consistent viral cause. In a larger exome study of 36 tumors, TP53 was mutated in 71% of cases and recurrent copy number changes affected CDKN2A, PTEN, and MYC. Despite a very low tumor mutational burden, the genomic landscape of FOSCC parallels HPV-negative HNSCC."
-
-  team="Zachary Skidmore, Bryan Fisk"
-
-  citation="Chu et al. 2026. Whole Exome Sequencing of Feline Oral Squamous Cell Carcinoma Reveals Genomic Parallels With Human Head and Neck Squamous Cell Carcinoma. Veterinary and Comparative Oncology. 24(2):300-312."
-
-  pmid="41725028"
-
-  citation2="Rodney et al. 2023. Genomic landscape and gene expression profiles of feline oral squamous cell carcinoma. Frontiers in Veterinary Science. 10:1079019."
-
-  pmid2="37266381"
-
-  citation3="Chu et al. 2020. A virome sequencing approach to feline oral squamous cell carcinoma to evaluate viral causative factors. Veterinary Microbiology. 240:108491."
-
-  pmid3="31902496"
-
-  image="/assets/img/research/FOSCC_vs_HNSCC_pathways.jpg"
-%}
-
-{% include project
-  title="Single-cell T-cell receptor repertoire profiling in dogs"
-
-  description="Spontaneous cancers in companion dogs are robust models of human disease, but tracking tumor-specific immune responses in these models requires species-specific reagents for single-cell T-cell receptor sequencing (scTCRseq). We developed and demonstrated dog-specific scTCRseq integrated with single-cell RNA sequencing using peripheral blood or lymph node samples from five healthy dogs, two dogs with T-cell lymphoma, and four dogs with melanoma. Across 77,809 V(D)J-expressing cells we observed nearly all known functional TCR alpha and beta gene segments, and found evidence supporting re-annotation of several segments previously considered pseudogenes. Healthy dogs had highly diverse repertoires, T-cell lymphomas had clonal repertoires, and vaccine-treated melanoma dogs were dominated by a few highly abundant clonotypes, predominantly activated CD8+ T cells that may represent anti-tumor T-cell populations. This approach enables immune monitoring in canine cancer immunotherapy studies."
-
-  team="My Hoang, Zachary Skidmore, Bryan Fisk"
-
-  citation="Hoang et al. 2024. Single-cell T-cell receptor repertoire profiling in dogs. Communications Biology. 7(1):484."
-
-  pmid="38649520"
-
-  image="/assets/img/research/dog_TCR_enrichment.jpg"
-%}
-
-{% include project
-  title="Endothelial cells are a key target of IFN-gamma during immune checkpoint blockade in a mouse model of bladder cancer"
-
-  description="To explore mechanisms of response to combined PD-1/CTLA-4 immune checkpoint blockade (ICB) in individual cell types, we generated single-cell RNA sequencing data from a mouse model of invasive urothelial carcinoma under three conditions: untreated tumors, treated tumors, and tumors treated after CD4+ T-cell depletion. Tumor cells were identified by detection of somatic variants and other cell types were classified computationally. Gene set enrichment analysis revealed that endothelial cells were enriched for upregulated IFN-gamma response genes in treated tumors, and functional experiments showed that knocking out IFN-gamma receptor 1 in endothelial cells inhibited treatment response. These results indicate that IFN-gamma signaling in endothelial cells is a key mediator of ICB-induced anti-tumor activity."
-
-  team="Sharon Freshour, Bryan Fisk, Matthew Mosior, Zachary Skidmore"
-
-  citation="Freshour et al. 2023. Endothelial cells are a key target of IFN-g during response to combined PD-1/CTLA-4 ICB treatment in a mouse model of bladder cancer. iScience. 26(10):107937."
-
-  pmid="37810214"
-
-  image="/assets/img/research/bladder_ICB_IFNg_graphical_abstract.jpg"
-
-%}
-
-{% include project
-  title="Genomic landscape of canine appendicular osteosarcoma"
-
-  description="Osteosarcoma is rare in children but is one of the most common cancers in adult large-breed dogs. We adapted an automated whole genome, exome, and RNA sequencing pipeline for use in dogs and comprehensively evaluated both the primary and pulmonary metastatic tumors from two dogs with appendicular osteosarcoma. Chromosomal lesions were the most common type of mutation, and copy-number-neutral loss of heterozygosity of mutant TP53 was the most significant driver event. The mutational landscape varied substantially between dogs but was similar within each patient. As in human osteosarcoma, canine tumors were characterized by loss of cell cycle checkpoint integrity and DNA damage response pathways, supporting mutational profiling of individual patients prior to targeted therapy."
-
-  team="Zachary Skidmore, Jason Kunisaki, Jason Walker"
-
-  citation="Chu et al. 2021. Unraveling the chaotic genomic landscape of primary and metastatic canine appendicular osteosarcoma with current sequencing technologies and bioinformatic approaches. PLoS One. 16(2):e0246443."
-
-  pmid="33556121"
-%}
-
-{% include project
-  title="A spontaneous aggressive ER+ mammary tumor model driven by Kras activation"
-
-  description="The NRL-PRL mouse model, defined by mammary-selective expression of transgenic rat prolactin, develops spontaneous ER+ mammary tumors, mimicking the association between elevated prolactin and risk of ER+ breast cancer in postmenopausal women. Whole-genome and exome sequencing of end-stage tumors revealed canonical activating mutations and copy number amplifications of Kras, and activating Ras alterations were confirmed in 79% of tumors in an extension cohort. Transcriptome analyses across the course of tumorigenesis revealed marked Ras-associated changes in established tumors compared with preneoplastic tissue, affecting mitosis, cell adhesion, invasion, and the surrounding tumor environment. These analyses suggest that prolactin creates a selective bottleneck for spontaneous Ras-driven tumors that may model a subset of aggressive clinical ER+ breast cancers."
-
-  team="Katie Campbell, Erica Barnell, Zachary Skidmore, Kilannin Krysiak"
-
-  citation="Campbell et al. 2019. A Spontaneous Aggressive ERα+ Mammary Tumor Model Is Driven by Kras Activation. Cell Reports. 28(6):1526-1537.e4."
-
-  pmid="31390566"
-
-  image="/assets/img/research/Kras_ER_mammary_graphical_abstract.jpg"
-%}
-
-{% include project
-  title="Genomic analysis of the Stat1-/- mouse model of ER+ breast cancer"
-
-  description="ER+ luminal tumors are the most frequent subtype of breast cancer. Stat1−/− mice develop mammary tumors that closely resemble this cancer subtype. To identify transforming events that contribute to tumorigenesis, we performed whole genome sequencing of Stat1−/− primary mammary tumors and matched normal tissues. This investigation identified somatic truncating mutations affecting the prolactin receptor (Prlr) in all tumor samples. Targeted sequencing confirmed the presence of these mutations in precancerous lesions, indicating this is an early event in tumorigenesis. Functional evaluation showed that co-expression of truncated and wild-type Prlr led to aberrant Stat3 and Stat5 activation downstream of the receptor, cellular transformation in vitro and tumor formation in vivo."
-
-  team="Kilannin Krysiak, Zachary Skidmore, Jasreet Hundal, Lee Trani"
-
-  image="/assets/img/research/Stat1_slider_image.png"
-
-  citation="Griffith, Chan et al. 2016. Cell Reports. 17(1):249-60."
-
-  pmid="27681435"
-%}
-
-<h2 data-magellan-destination="Immunogenomics">Immunogenomics</h2>
-<a name="Immunogenomics"></a>
-
-{% include project
-  title="Neoantigen characterization and personalized cancer vaccine design"
-
-  description="In support of numerous clinical trials, we create and apply immunogenomics tools to help predict response to checkpoint blockade therapies and design personalized cancer vaccines. Our pVACtools suite provides an end-to-end solution for neoantigen characterization: identifying altered peptides arising from point mutations, insertions and deletions, gene fusions, and splicing alterations; predicting peptide:MHC binding with an ensemble of class I and II algorithms; prioritizing candidates using expression, clonality, and other features; and supporting the design of DNA, mRNA, and synthetic long peptide vaccines. We have shown that accounting for proximal (nearby) germline and somatic variants improves neoantigen prediction, and developed pVACview, an interactive tool that lets researchers and clinicians efficiently review, prioritize, and select neoantigen candidates. The latest release, pVACtools v6, adds peptide presentation and immunogenicity scoring, reference proteome similarity checks, new tools for splicing-derived and noncanonical neoantigens, improved vector vaccine design, and support for many non-human species."
-
-  team="Susanna Kiwala, My Hoang, Huiming Xia, Evelyn Schmidt, Miller Richters, Luke Hendrickson, Kelsy Cotto, Zachary Skidmore, Kartik Singhal, Jennie Yao, Mariam Khanfar, Isabel Risch, Joshua McMichael, Jasreet Hundal, Katie Campbell, Yang-Yang Feng, Connor Liu, Aaron Graubert, Amber Wollam, Jason Walker"
-
-  image="/assets/img/research/immunogenomics.png"
-
-  citation="Hoang et al. 2026. pVACtools v6: A comprehensive suite for neoantigen prediction, visualization, and therapy design. arXiv:2606.26659."
-
-  pmid="42396206"
-
-  citation2="Xia et al. 2024. pVACview: an interactive visualization tool for efficient neoantigen prioritization and selection. Genome Medicine. 16(1):132."
-
-  pmid2="39538339"
-
-  citation3="Hundal, Kiwala et al. 2020. pVACtools: A Computational Toolkit to Identify and Visualize Cancer Neoantigens. Cancer Immunology Research. 8(3):409-420."
-
-  pmid3="31907209"
-
-  citation4="Hundal et al. 2019. Accounting for proximal variants improves neoantigen prediction. Nature Genetics. 51(1):175-179."
-
-  pmid4="30510237"
-
-  citation5="Hundal et al. 2016. pVAC-Seq: A genome-guided in silico approach to identifying tumor neoantigens. Genome Medicine. 8(1):11."
-
-  pmid5="26825632"
-%}
-
-{% include project
-  title="Computational prediction of MHC anchor locations guides neoantigen identification and prioritization"
-
-  description="Most neoantigens arise from single-nucleotide variants, so differences between mutant and wild-type peptides are subtle. A potentially underappreciated factor in neoantigen prediction is where the mutation falls relative to the anchor positions that bind the peptide to a patient's specific MHC molecules: some positions are presented to the T-cell receptor for recognition while others anchor the peptide to the MHC. We computationally predicted anchor positions for different peptide lengths across 328 common HLA alleles and identified distinct anchoring patterns among them. Analysis of 923 tumor samples showed that 6 to 38% of neoantigen candidates are potentially misclassified and can be rescued using allele-specific anchor knowledge. Anchor predictions were supported by protein crystallography structures and experimentally validated with peptide-MHC stability and competition binding assays, and have been incorporated into pVACtools to improve neoantigen selection for clinical studies."
-
-  team="Huiming Xia, Joshua McMichael, Miller Richters, Anamika Basu, Cody Ramirez, Kelsy Cotto, Sharon Freshour, Jasreet Hundal, Susanna Kiwala"
-
-  citation="Xia, McMichael et al. 2023. Computational prediction of MHC anchor locations guides neoantigen identification and prioritization. Science Immunology. 8(82):eabg2200."
-
-  pmid="37027480"
-
-  image="/assets/img/research/MHC_anchor_scenarios.jpg"
-%}
-
-{% include project
-  title="Genomic and immunologic diversity of malignant brain tumors through multisector analysis"
-
-  description="Targeted and immune-based therapies have shown limited efficacy against primary brain malignancies such as glioblastoma, and intratumoral heterogeneity is implicated in treatment resistance. To understand whether this diversity is also present in brain metastases, and how it shapes the local immune microenvironment, we profiled 93 spatially distinct regions from 30 malignant brain tumors using whole-exome, RNA, and T-cell receptor sequencing. Gliomas showed significantly greater spatial heterogeneity of genomic alterations and neoantigens than brain metastases, and this diversity was mirrored in the distribution of T-cell clones, with some gliomas harboring highly expanded but spatially restricted clonotypes. These results highlight the importance of multisector analysis for the design of targeted and immune-based therapies, including neoantigen vaccines, against intracranial malignancies."
-
-  team="Miller Richters, Zachary Skidmore, Bryan Fisk"
-
-  citation="Schaettler et al. 2022. Characterization of the Genomic and Immunologic Diversity of Malignant Brain Tumors through Multisector Analysis. Cancer Discovery. 12(1):154-171."
-
-  pmid="34610950"
-
-  image="/assets/img/research/brain_tumor_multisector.jpg"
-
-%}
-
-<h2 data-magellan-destination="Personalized_neoantigen_vaccine_clinical_trials">Personalized neoantigen vaccine clinical trials</h2>
-<a name="Personalized_neoantigen_vaccine_clinical_trials"></a>
-
-[//]: # (Note that this section is not formatted the same as other projects above and below)
-
-As part of our interest in precision medicine and cancer genomics, we have been and are currently involved with several clinical trials at Washington University School of Medicine in which personalized cancer vaccines were designed using patient-specific neoantigens identified with our pVACtools software. All involve personalized cancer vaccines either alone or in combination with other therapies (most commonly checkpoint blockade therapy). Several of these trials have now completed and reported their results, showing that personalized neoantigen vaccines are safe, feasible, and induce neoantigen-specific T-cell responses in patients with triple-negative breast cancer, glioblastoma, pancreatic cancer, and follicular lymphoma. Publications are linked below for trials that have reported results; the remaining trials are ongoing or awaiting publication.
-
-#### Kidney Cancer (Renal Cell Carcinoma)
-
-PolyImmune {Durvalumab (MEDI4736) and Tremelimumab} & Vaccine Orchestrated Treatment for Patients With Advanced/Metastatic Renal Cell Carcinoma [(NCT03598816)](https://clinicaltrials.gov/ct2/show/NCT03598816)
-
-#### Lung Cancer
-
-A Personal Cancer Vaccine (NEO-PV-01) With Pembrolizumab and Chemotherapy for Patients With Lung Cancer [(NCT03380871)](https://clinicaltrials.gov/ct2/show/NCT03380871)
-
-Personalized Neoantigen Vaccine in Combination With Durvalumab (MEDI4736) in Extensive Stage Small Cell Lung Cancer [(NCT04397003)](https://clinicaltrials.gov/ct2/show/NCT04397003)
-
-#### Brain Cancer
-
-Neoantigen-based Personalized DNA Vaccine in Patients With Newly Diagnosed, Unmethylated Glioblastoma [(NCT04015700)](https://clinicaltrials.gov/ct2/show/NCT04015700) PMID: [42120910](https://pubmed.ncbi.nlm.nih.gov/42120910/)
-
-Neoantigen-based Personalized Vaccine Combined With Immune Checkpoint Blockade Therapy in Patients With Newly Diagnosed, Unmethylated Glioblastoma [(NCT03422094)](https://clinicaltrials.gov/ct2/show/NCT03422094)
-
-Neoepitope-based Personalized DNA Vaccine Approach in Pediatric Patients With Recurrent Brain Tumors [(NCT03988283)](https://clinicaltrials.gov/ct2/show/NCT03988283)
-
-#### Breast Cancer
-
-Safety and Immunogenicity of a Personalized Polyepitope DNA Vaccine Strategy in Breast Cancer Patients With Persistent Triple-Negative Disease Following Neoadjuvant Chemotherapy [(NCT02348320)](https://clinicaltrials.gov/ct2/show/NCT02348320) PMID: [39538331](https://pubmed.ncbi.nlm.nih.gov/39538331/)
-
-Neoantigen DNA Vaccine Alone vs. Neoantigen DNA Vaccine Plus Durvalumab in Triple Negative Breast Cancer Patients Following Standard of Care Therapy [(NCT03199040)](https://clinicaltrials.gov/ct2/show/NCT03199040)
-
-#### Pancreatic Cancer
-
-Neoantigen DNA Vaccine in Pancreatic Cancer Patients Following Surgical Resection and Adjuvant Chemotherapy [(NCT03122106)](https://clinicaltrials.gov/ct2/show/NCT03122106) PMID: [42696575](https://pubmed.ncbi.nlm.nih.gov/42696575/)
-
-Neoantigen Peptide Vaccine Strategy in Pancreatic Cancer Patients Following Surgical Resection and Adjuvant Chemotherapy [(NCT03956056)](https://clinicaltrials.gov/ct2/show/NCT03956056) PMID: [42696575](https://pubmed.ncbi.nlm.nih.gov/42696575/)
-
-Neoantigen Vaccines in Pancreatic Cancer in the Window Prior to Surgery [(NCT05111353)](https://clinicaltrials.gov/ct2/show/NCT05111353)
-
-#### Follicular Lymphoma
-
-Personalized Tumor Vaccine Strategy and PD-1 Blockade in Patients With Follicular Lymphoma [(NCT03121677)](https://clinicaltrials.gov/ct2/show/NCT03121677) PMID: [38713894](https://pubmed.ncbi.nlm.nih.gov/38713894/)
-
-#### Prostate Cancer
-
-Neoantigen DNA Vaccine in Combination With Nivolumab/Ipilimumab and PROSTVAC in Metastatic Hormone-Sensitive Prostate Cancer [(NCT03532217)](https://clinicaltrials.gov/ct2/show/NCT03532217)
-
-#### Melanoma (collaboration with UPenn/PICI)
-
-Dendritic Cell Vaccination in Patients With Advanced Melanoma [(NCT03092453)](https://clinicaltrials.gov/ct2/show/NCT03092453)
-
-#### Colorectal Cancer (collab with UPenn/PICI)
-
-DC Vaccine in Colorectal Cancer [(NCT03730948)](https://clinicaltrials.gov/ct2/show/NCT03730948)
-
-<h2 data-magellan-destination="Targeted_therapy_clinical_trials">Targeted therapy clinical trials</h2>
-<a name="Targeted_therapy_clinical_trials"></a>
-
-[//]: # (Note that this section is not formatted the same as other projects above and below)
-
-#### Breast Cancer
-
-Personalized ctDNA micro-panels can monitor and predict clinical outcomes for patients with triple-negative breast cancer [(NCT02124902)](https://clinicaltrials.gov/ct2/show/NCT02124902) PMID: [36273232](https://pubmed.ncbi.nlm.nih.gov/36273232/)
-
-Immunogenomic profiling and pathological response results from a clinical trial of docetaxel and carboplatin in triple-negative breast cancer [(NCT02124902)](https://clinicaltrials.gov/ct2/show/NCT02124902) & [(NCT02547987)](https://clinicaltrials.gov/ct2/show/NCT02547987) PMID: [34173924](https://pubmed.ncbi.nlm.nih.gov/34173924/)
-
-A Phase II Trial of Neoadjuvant MK-2206, an AKT Inhibitor, with Anastrozole in Clinical Stage II or III PIK3CA-Mutant ER-Positive and HER2-Negative Breast Cancer [(NCT01776008)](https://clinicaltrials.gov/ct2/show/NCT01776008) PMID: [28874413](https://pubmed.ncbi.nlm.nih.gov/28874413/)
-
-NeoPalAna: Neoadjuvant Palbociclib, a Cyclin-Dependent Kinase 4/6 Inhibitor, and Anastrozole for Clinical Stage 2 or 3 Estrogen Receptor-Positive Breast Cancer [(NCT01723774)](https://clinicaltrials.gov/ct2/show/NCT01723774) PMID: [28270497](https://pubmed.ncbi.nlm.nih.gov/28270497/)
-
-Genomic characterization of HER2-positive breast cancer and response to neoadjuvant trastuzumab and chemotherapy-results from the ACOSOG Z1041 (Alliance) trial. [(NCT00513292)](https://clinicaltrials.gov/ct2/show/NCT00513292) PMID: [28453704](https://pubmed.ncbi.nlm.nih.gov/28453704/)
-
-A Phase I Trial of BKM120 (Buparlisib) in Combination with Fulvestrant in Postmenopausal Women with Estrogen Receptor-Positive Metastatic Breast Cancer [(NCT01339442)](https://clinicaltrials.gov/ct2/show/NCT01339442) PMID: [26563128](https://pubmed.ncbi.nlm.nih.gov/26563128/)
-
-#### Brain Cancer
-
-NT-I7, a Long-Acting Interleukin 7, Increases Lymphocyte Counts and Induces CD8+ T-cell Clonotype Expansion in Patients with Newly Diagnosed High-Grade Gliomas [(NCT03687957)](https://clinicaltrials.gov/ct2/show/NCT03687957) PMID: [41880597](https://pubmed.ncbi.nlm.nih.gov/41880597/)
-
-#### Lymphoma
-
-Phase 1/dose expansion trial of brentuximab vedotin and lenalidomide in relapsed or refractory diffuse large B-cell lymphoma [(NCT02086604)](https://clinicaltrials.gov/ct2/show/NCT02086604) PMID: [34780623](https://pubmed.ncbi.nlm.nih.gov/34780623/)
-
-Phase I Trial of N-803, an IL15 Receptor Agonist, with Rituximab in Patients with Indolent Non-Hodgkin Lymphoma [(NCT02384954)](https://clinicaltrials.gov/ct2/show/NCT02384954) PMID: [33832946](https://pubmed.ncbi.nlm.nih.gov/33832946/)
-
-Single-Agent Ibrutinib in Relapsed or Refractory Follicular Lymphoma: A Phase 2 Consortium Trial [(NCT01849263)](https://clinicaltrials.gov/ct2/show/NCT01849263) PMID: [29074501](https://pubmed.ncbi.nlm.nih.gov/29074501/)
-
-#### Head and Neck Cancer
-
-Neoadjuvant and Adjuvant Pembrolizumab in Resectable Locally Advanced, Human Papillomavirus-Unrelated Head and Neck Cancer: A Multicenter, Phase 2 Trial [(NCT02296684)](https://clinicaltrials.gov/ct2/show/NCT02296684) PMID: [32665297](https://pubmed.ncbi.nlm.nih.gov/32665297/)
-
-<h2 data-magellan-destination="Variant_interpretation">Variant interpretation</h2>
-<a name="Variant_interpretation"></a>
-
-{% include project
-  title="CIViC: a community knowledgebase for expert crowdsourcing the clinical interpretation of variants in cancer"
-
-  description="CIViC is an expert-crowdsourced knowledgebase for Clinical Interpretation of Variants in Cancer describing the therapeutic, prognostic, diagnostic and predisposing relevance of inherited and somatic variants of all types. CIViC is committed to open-source code, open-access content, public application programming interfaces (APIs) and provenance of supporting evidence to allow for the transparent creation of current and accurate variant interpretations for use in cancer precision medicine. We published a formal standard operating procedure for CIViC curation to support community-driven curation and regular submission of interpretations to ClinVar. CIViC has since grown to more than 300 contributors and serves as the curation platform for ClinGen Somatic Cancer. Recent updates added Predisposing, Oncogenic and Functional evidence types, Molecular Profiles for complex combinations of variants, new Features representing fusions, genomic regions and genome-wide biomarkers, ClinVar submission of Assertions, and guidance for the use of AI in curation. Through the Variant Interpretation for Cancer Consortium (VICC), we also harmonized CIViC with five other prominent cancer variant knowledgebases into a meta-knowledgebase of 12,856 aggregate interpretations, substantially improving the matching of patients to variant interpretations of potential clinical significance."
-
-  team="Arpad Danos, Kilannin Krysiak, Jason Saliba, Adam Coffman, Joshua McMichael, Susanna Kiwala, Morteza Seifi, Mariam Khanfar, Lars Schimmelpfennig, Nilan Patel, Luke Hendrickson, My Hoang, Kartik Singhal, Kelsy Cotto, Zachary Skidmore, Nicholas Spies, Benjamin Ainscough, Cody Ramirez, Lynzey Kujan, Lana Sheta, Shahil Pema, Kaitlin Clark, Brian Li, Erica Barnell, Alex Wagner, Connor Liu, Rachel Bilski, Robert Lesurf, Yang Yang Feng, Lee Trani, Matt Matlock, Avinash Ramu, Katie Campbell, Greg Spies, Aaron Graubert, Amber Wollam, Jason Walker"
-
-  image="/assets/img/research/GP-127_CIViC_simplified-overview_v2d.png"
-
-  citation="Danos et al. 2026. CIViC 2026: expanding cancer variant curation with AI, genome-wide biomarkers, and genomic regions. Nucleic Acids Research."
-
-  pmid="43059394"
-
-  citation2="Krysiak et al. 2023. CIViCdb 2022: evolution of an open-access cancer variant interpretation knowledgebase. Nucleic Acids Research. 51(D1):D1230-D1241."
-
-  pmid2="36373660"
-
-  citation3="Krysiak et al. 2022. A community approach to the cancer-variant-interpretation bottleneck. Nature Cancer. 3(5):522-525."
-
-  pmid3="35624339"
-
-  citation4="Wagner et al. 2020. A harmonized meta-knowledgebase of clinical interpretations of somatic genomic variants in cancer. Nature Genetics. 52(4):448-457."
-
-  pmid4="32246132"
-
-  citation5="Danos et al. 2019. Standard operating procedure for curation and clinical interpretation of variants in cancer. Genome Medicine. 11(1):76."
-
-  pmid5="31779674"
-
-  citation6="Griffith, Spies, Krysiak et al. 2017. CIViC is a community knowledgebase for expert crowdsourcing the clinical interpretation of variants in cancer. Nature Genetics. 49(2):170–174."
-
-  pmid6="28138153"
-%}
-
 <h2 data-magellan-destination="Precision_medicine">Precision medicine</h2>
 <a name="Precision_medicine"></a>
 
@@ -538,41 +450,129 @@ Neoadjuvant and Adjuvant Pembrolizumab in Resectable Locally Advanced, Human Pap
   pmid="26645048"
 %}
 
-<h2 data-magellan-destination="AI_and_machine_learning">AI and machine learning</h2>
-<a name="AI_and_machine_learning"></a>
+<h2 data-magellan-destination="Targeted_therapy_clinical_trials">Targeted therapy clinical trials</h2>
+<a name="Targeted_therapy_clinical_trials"></a>
+
+[//]: # (Note that this section is not formatted the same as other projects above and below)
+
+#### Breast Cancer
+
+Personalized ctDNA micro-panels can monitor and predict clinical outcomes for patients with triple-negative breast cancer [(NCT02124902)](https://clinicaltrials.gov/ct2/show/NCT02124902) PMID: [36273232](https://pubmed.ncbi.nlm.nih.gov/36273232/)
+
+Immunogenomic profiling and pathological response results from a clinical trial of docetaxel and carboplatin in triple-negative breast cancer [(NCT02124902)](https://clinicaltrials.gov/ct2/show/NCT02124902) & [(NCT02547987)](https://clinicaltrials.gov/ct2/show/NCT02547987) PMID: [34173924](https://pubmed.ncbi.nlm.nih.gov/34173924/)
+
+A Phase II Trial of Neoadjuvant MK-2206, an AKT Inhibitor, with Anastrozole in Clinical Stage II or III PIK3CA-Mutant ER-Positive and HER2-Negative Breast Cancer [(NCT01776008)](https://clinicaltrials.gov/ct2/show/NCT01776008) PMID: [28874413](https://pubmed.ncbi.nlm.nih.gov/28874413/)
+
+NeoPalAna: Neoadjuvant Palbociclib, a Cyclin-Dependent Kinase 4/6 Inhibitor, and Anastrozole for Clinical Stage 2 or 3 Estrogen Receptor-Positive Breast Cancer [(NCT01723774)](https://clinicaltrials.gov/ct2/show/NCT01723774) PMID: [28270497](https://pubmed.ncbi.nlm.nih.gov/28270497/)
+
+Genomic characterization of HER2-positive breast cancer and response to neoadjuvant trastuzumab and chemotherapy-results from the ACOSOG Z1041 (Alliance) trial. [(NCT00513292)](https://clinicaltrials.gov/ct2/show/NCT00513292) PMID: [28453704](https://pubmed.ncbi.nlm.nih.gov/28453704/)
+
+A Phase I Trial of BKM120 (Buparlisib) in Combination with Fulvestrant in Postmenopausal Women with Estrogen Receptor-Positive Metastatic Breast Cancer [(NCT01339442)](https://clinicaltrials.gov/ct2/show/NCT01339442) PMID: [26563128](https://pubmed.ncbi.nlm.nih.gov/26563128/)
+
+#### Brain Cancer
+
+NT-I7, a Long-Acting Interleukin 7, Increases Lymphocyte Counts and Induces CD8+ T-cell Clonotype Expansion in Patients with Newly Diagnosed High-Grade Gliomas [(NCT03687957)](https://clinicaltrials.gov/ct2/show/NCT03687957) PMID: [41880597](https://pubmed.ncbi.nlm.nih.gov/41880597/)
+
+#### Lymphoma
+
+Phase 1/dose expansion trial of brentuximab vedotin and lenalidomide in relapsed or refractory diffuse large B-cell lymphoma [(NCT02086604)](https://clinicaltrials.gov/ct2/show/NCT02086604) PMID: [34780623](https://pubmed.ncbi.nlm.nih.gov/34780623/)
+
+Phase I Trial of N-803, an IL15 Receptor Agonist, with Rituximab in Patients with Indolent Non-Hodgkin Lymphoma [(NCT02384954)](https://clinicaltrials.gov/ct2/show/NCT02384954) PMID: [33832946](https://pubmed.ncbi.nlm.nih.gov/33832946/)
+
+Single-Agent Ibrutinib in Relapsed or Refractory Follicular Lymphoma: A Phase 2 Consortium Trial [(NCT01849263)](https://clinicaltrials.gov/ct2/show/NCT01849263) PMID: [29074501](https://pubmed.ncbi.nlm.nih.gov/29074501/)
+
+#### Head and Neck Cancer
+
+Neoadjuvant and Adjuvant Pembrolizumab in Resectable Locally Advanced, Human Papillomavirus-Unrelated Head and Neck Cancer: A Multicenter, Phase 2 Trial [(NCT02296684)](https://clinicaltrials.gov/ct2/show/NCT02296684) PMID: [32665297](https://pubmed.ncbi.nlm.nih.gov/32665297/)
+
+<h2 data-magellan-destination="Personalized_neoantigen_vaccine_clinical_trials">Personalized neoantigen vaccine clinical trials</h2>
+<a name="Personalized_neoantigen_vaccine_clinical_trials"></a>
+
+[//]: # (Note that this section is not formatted the same as other projects above and below)
+
+As part of our interest in precision medicine and cancer genomics, we have been and are currently involved with several clinical trials at Washington University School of Medicine in which personalized cancer vaccines were designed using patient-specific neoantigens identified with our pVACtools software. All involve personalized cancer vaccines either alone or in combination with other therapies (most commonly checkpoint blockade therapy). Several of these trials have now completed and reported their results, showing that personalized neoantigen vaccines are safe, feasible, and induce neoantigen-specific T-cell responses in patients with triple-negative breast cancer, glioblastoma, pancreatic cancer, and follicular lymphoma. Publications are linked below for trials that have reported results; the remaining trials are ongoing or awaiting publication.
+
+#### Kidney Cancer (Renal Cell Carcinoma)
+
+PolyImmune {Durvalumab (MEDI4736) and Tremelimumab} & Vaccine Orchestrated Treatment for Patients With Advanced/Metastatic Renal Cell Carcinoma [(NCT03598816)](https://clinicaltrials.gov/ct2/show/NCT03598816)
+
+#### Lung Cancer
+
+A Personal Cancer Vaccine (NEO-PV-01) With Pembrolizumab and Chemotherapy for Patients With Lung Cancer [(NCT03380871)](https://clinicaltrials.gov/ct2/show/NCT03380871)
+
+Personalized Neoantigen Vaccine in Combination With Durvalumab (MEDI4736) in Extensive Stage Small Cell Lung Cancer [(NCT04397003)](https://clinicaltrials.gov/ct2/show/NCT04397003)
+
+#### Brain Cancer
+
+Neoantigen-based Personalized DNA Vaccine in Patients With Newly Diagnosed, Unmethylated Glioblastoma [(NCT04015700)](https://clinicaltrials.gov/ct2/show/NCT04015700) PMID: [42120910](https://pubmed.ncbi.nlm.nih.gov/42120910/)
+
+Neoantigen-based Personalized Vaccine Combined With Immune Checkpoint Blockade Therapy in Patients With Newly Diagnosed, Unmethylated Glioblastoma [(NCT03422094)](https://clinicaltrials.gov/ct2/show/NCT03422094)
+
+Neoepitope-based Personalized DNA Vaccine Approach in Pediatric Patients With Recurrent Brain Tumors [(NCT03988283)](https://clinicaltrials.gov/ct2/show/NCT03988283)
+
+#### Breast Cancer
+
+Safety and Immunogenicity of a Personalized Polyepitope DNA Vaccine Strategy in Breast Cancer Patients With Persistent Triple-Negative Disease Following Neoadjuvant Chemotherapy [(NCT02348320)](https://clinicaltrials.gov/ct2/show/NCT02348320) PMID: [39538331](https://pubmed.ncbi.nlm.nih.gov/39538331/)
+
+Neoantigen DNA Vaccine Alone vs. Neoantigen DNA Vaccine Plus Durvalumab in Triple Negative Breast Cancer Patients Following Standard of Care Therapy [(NCT03199040)](https://clinicaltrials.gov/ct2/show/NCT03199040)
+
+#### Pancreatic Cancer
+
+Neoantigen DNA Vaccine in Pancreatic Cancer Patients Following Surgical Resection and Adjuvant Chemotherapy [(NCT03122106)](https://clinicaltrials.gov/ct2/show/NCT03122106) PMID: [42696575](https://pubmed.ncbi.nlm.nih.gov/42696575/)
+
+Neoantigen Peptide Vaccine Strategy in Pancreatic Cancer Patients Following Surgical Resection and Adjuvant Chemotherapy [(NCT03956056)](https://clinicaltrials.gov/ct2/show/NCT03956056) PMID: [42696575](https://pubmed.ncbi.nlm.nih.gov/42696575/)
+
+Neoantigen Vaccines in Pancreatic Cancer in the Window Prior to Surgery [(NCT05111353)](https://clinicaltrials.gov/ct2/show/NCT05111353)
+
+#### Follicular Lymphoma
+
+Personalized Tumor Vaccine Strategy and PD-1 Blockade in Patients With Follicular Lymphoma [(NCT03121677)](https://clinicaltrials.gov/ct2/show/NCT03121677) PMID: [38713894](https://pubmed.ncbi.nlm.nih.gov/38713894/)
+
+#### Prostate Cancer
+
+Neoantigen DNA Vaccine in Combination With Nivolumab/Ipilimumab and PROSTVAC in Metastatic Hormone-Sensitive Prostate Cancer [(NCT03532217)](https://clinicaltrials.gov/ct2/show/NCT03532217)
+
+#### Melanoma (collaboration with UPenn/PICI)
+
+Dendritic Cell Vaccination in Patients With Advanced Melanoma [(NCT03092453)](https://clinicaltrials.gov/ct2/show/NCT03092453)
+
+#### Colorectal Cancer (collab with UPenn/PICI)
+
+DC Vaccine in Colorectal Cancer [(NCT03730948)](https://clinicaltrials.gov/ct2/show/NCT03730948)
+
+<h2 data-magellan-destination="Variant_interpretation">Variant interpretation</h2>
+<a name="Variant_interpretation"></a>
 
 {% include project
-  title="Connecting large language models to DGIdb and CIViC with the Model Context Protocol"
+  title="CIViC: a community knowledgebase for expert crowdsourcing the clinical interpretation of variants in cancer"
 
-  description="Knowledgebases like DGIdb and CIViC are accessed through structured web interfaces and API calls that require users to translate natural-language questions into database-specific queries, while large language models (LLMs) offer a natural-language interface but cannot guarantee coverage of specialized, rapidly updated resources from pretraining alone. To bridge this gap, we developed Model Context Protocol (MCP) servers for DGIdb and CIViC that let LLMs query each resource's API directly, so users can ask complex questions about drug-gene interactions and rapidly summarize expertly curated cancer variant interpretations. The DGIdb MCP server improved an LLM's ability to answer questions requiring accurate, current biomedical knowledge, and in benchmarking the CIViC MCP server improved the accuracy of clinical significance retrieval while avoiding the much greater latency of web-browsing agents. Both servers are openly available and can be used through the Claude desktop app, and an MCP-supported chatbot is available to CIViC users at civicdb.org/mcp-chat."
+  description="CIViC is an expert-crowdsourced knowledgebase for Clinical Interpretation of Variants in Cancer describing the therapeutic, prognostic, diagnostic and predisposing relevance of inherited and somatic variants of all types. CIViC is committed to open-source code, open-access content, public application programming interfaces (APIs) and provenance of supporting evidence to allow for the transparent creation of current and accurate variant interpretations for use in cancer precision medicine. We published a formal standard operating procedure for CIViC curation to support community-driven curation and regular submission of interpretations to ClinVar. CIViC has since grown to more than 300 contributors and serves as the curation platform for ClinGen Somatic Cancer. Recent updates added Predisposing, Oncogenic and Functional evidence types, Molecular Profiles for complex combinations of variants, new Features representing fusions, genomic regions and genome-wide biomarkers, ClinVar submission of Assertions, and guidance for the use of AI in curation. Through the Variant Interpretation for Cancer Consortium (VICC), we also harmonized CIViC with five other prominent cancer variant knowledgebases into a meta-knowledgebase of 12,856 aggregate interpretations, substantially improving the matching of patients to variant interpretations of potential clinical significance."
 
-  team="Lars Schimmelpfennig, Joshua McMichael, Adam Coffman, Susanna Kiwala, Kilannin Krysiak, Mariam Khanfar, Jennie Yao, Jason Saliba, Arpad Danos, Alex Wagner"
+  team="Arpad Danos, Kilannin Krysiak, Jason Saliba, Adam Coffman, Joshua McMichael, Susanna Kiwala, Morteza Seifi, Mariam Khanfar, Lars Schimmelpfennig, Nilan Patel, Luke Hendrickson, My Hoang, Kartik Singhal, Kelsy Cotto, Zachary Skidmore, Nicholas Spies, Benjamin Ainscough, Cody Ramirez, Lynzey Kujan, Lana Sheta, Shahil Pema, Kaitlin Clark, Brian Li, Erica Barnell, Alex Wagner, Connor Liu, Rachel Bilski, Robert Lesurf, Yang Yang Feng, Lee Trani, Matt Matlock, Avinash Ramu, Katie Campbell, Greg Spies, Aaron Graubert, Amber Wollam, Jason Walker"
 
-  citation="Schimmelpfennig et al. 2026. Searching the druggable genome using large language models. Bioinformatics. 42(9):btag632."
+  image="/assets/img/research/GP-127_CIViC_simplified-overview_v2d.png"
 
-  pmid="42631692"
+  citation="Danos et al. 2026. CIViC 2026: expanding cancer variant curation with AI, genome-wide biomarkers, and genomic regions. Nucleic Acids Research."
 
-  citation2="Schimmelpfennig et al. 2026. CIViC MCP: integrating large language models with the Clinical Interpretations of Variants in Cancer. Bioinformatics Advances. 6(1):vbag209."
+  pmid="43059394"
 
-  pmid2="42592377"
+  citation2="Krysiak et al. 2023. CIViCdb 2022: evolution of an open-access cancer variant interpretation knowledgebase. Nucleic Acids Research. 51(D1):D1230-D1241."
 
-  image="/assets/img/research/DGIdb_CIViC_MCP_LLM.jpg"
+  pmid2="36373660"
 
-  image_tall="true"
-%}
+  citation3="Krysiak et al. 2022. A community approach to the cancer-variant-interpretation bottleneck. Nature Cancer. 3(5):522-525."
 
-{% include project
-  title="A deep learning approach to automate refinement of somatic variant calling"
+  pmid3="35624339"
 
-  description="Accurate identification of somatic variants is essential for cancer genomic analysis, and manual review of automated variant calls is typically required as a final refinement step. However, manual refinement is time-consuming, costly, poorly standardized, and non-reproducible. We first published a standard operating procedure for manual somatic variant refinement, and then systematized the process using a deep learning model (DeepSVR) trained on 41,000 manually reviewed variants from 440 sequencing cases. The model accurately recapitulated manual refinement labels in three independent test sets and accurately predicted somatic variants confirmed by orthogonal validation sequencing, while reducing bias for variants otherwise subject to high inter-reviewer variability."
+  citation4="Wagner et al. 2020. A harmonized meta-knowledgebase of clinical interpretations of somatic genomic variants in cancer. Nature Genetics. 52(4):448-457."
 
-  team="Ben Ainscough, Erica Barnell, Katie Campbell, Kilannin Krysiak, Lana Sheta, Shahil Pema, Alina Schmidt, Miller Richters, Kelsy Cotto, Arpad Danos, Cody Ramirez, Zachary Skidmore, Nick Spies, Jasreet Hundal, Malik Sediqzad, Jason Kunisaki, Felicia Gomez, Lee Trani, Matthew Matlock, Alex Wagner"
+  pmid4="32246132"
 
-  citation="Ainscough, Barnell et al. 2018. A deep learning approach to automate refinement of somatic variant calling from cancer sequencing data. Nature Genetics. 50(12):1735-1743."
+  citation5="Danos et al. 2019. Standard operating procedure for curation and clinical interpretation of variants in cancer. Genome Medicine. 11(1):76."
 
-  pmid="30397337"
+  pmid5="31779674"
 
-  citation2="Barnell et al. 2019. Standard operating procedure for somatic variant refinement of sequencing data with paired tumor and normal samples. Genetics in Medicine. 21(4):972-981."
+  citation6="Griffith, Spies, Krysiak et al. 2017. CIViC is a community knowledgebase for expert crowdsourcing the clinical interpretation of variants in cancer. Nature Genetics. 49(2):170–174."
 
-  pmid2="30287923"
+  pmid6="28138153"
 %}
