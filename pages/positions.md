@@ -16,6 +16,7 @@ header:
 
 <a name="cvc"></a>
 ### Cancer Variant Curator
+{: data-magellan-destination="cvc"}
 
 We are currently seeking to hire a Cancer Variant Curator. If you are interested to learn more please contact us for details.
 
@@ -50,6 +51,7 @@ Related publications:
 
 <a name="bioinfostaff"></a>
 ### Bioinformatics staff
+{: data-magellan-destination="bioinfostaff"}
 
 We are currently seeking to hire at least one bioinformatician. If you are interested to learn more please contact us for details or follow the [Application Link](https://wustl.wd1.myworkdayjobs.com/en-US/External/job/Washington-University-Medical-Campus/Bioinformatics-Research-Analyst---Oncology_JR51001).
 
@@ -70,5 +72,6 @@ Assists in developing and conducting research projects, including experimental d
 
 <a name="cs_eng"></a>
 ### Computer scientist and engineering staff
+{: data-magellan-destination="cs_eng"}
 
 While we do not currently have official positions open for software engineers, we are often aware of such positions. Please feel free to contact us if you are a computer scientist or engineer with a strong interest in application of these skills to basic and translational cancer research.

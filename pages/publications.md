@@ -17,11 +17,6 @@ header:
     <li data-magellan-arrival="2023"><a href="#2023">2023</a></li>
     <li data-magellan-arrival="2022"><a href="#2022">2022</a></li>
     <li data-magellan-arrival="2021"><a href="#2021">2021</a></li>
-    <li data-magellan-arrival="2020"><a href="#2020">2020</a></li>
-    <li data-magellan-arrival="2019"><a href="#2019">2019</a></li>
-    <li data-magellan-arrival="2018"><a href="#2018">2018</a></li>
-    <li data-magellan-arrival="2017"><a href="#2017">2017</a></li>
-    <li data-magellan-arrival="2016"><a href="#2016">2016</a></li>
     <li data-magellan-arrival="Older"><a href="#Older">Older</a></li>
     <li data-magellan-arrival="All"><a href="#All">All</a></li>
   </ul>
@@ -158,8 +153,8 @@ header:
 
 {% include publication authors="Freshour SL, Kiwala S*, Cotto KC*, Coffman AC, McMichael FJ, Song JJ, Griffith M+, Griffith OL+, Wagner AH+" title="Integration of the Drug–Gene Interaction Database (DGIdb 4.0) with open crowdsource efforts" journal="Nucleic Acids Research. 2021 Jan 8" doi="10.1093/nar/gkaa1084" pmid="33237278" %}
 
-<h2 data-magellan-destination="2020">2020</h2>
-<a name="2020"></a>
+<h2 data-magellan-destination="Older">Older</h2>
+<a name="Older"></a>
 
 {% include publication authors="Uppaluri R, Campbell KM, Egloff AM, Zolkind P, Skidmore ZL, Nussenbaum B, Paniello RC, Rich JT, Jackson R, Pipkorn P, Michel LS, Ley J, Oppelt P, Dunn GP, Barnell EK, Spies NC, Lin T, Li T, Mulder D, Hanna Y, Cirlan I, Pugh TJ, Mudianto T, Riley R, Zhou L, Jo VY, Stachler MD, Hanna GJ, Kass JI, Haddad RI, Schoenfeld JD, Gjini E, Lako A, Thorstad WL, Gay HA, Daly M, Rodig S, Hagemann IS, Kallogjeri D, Piccirillo JF, Chernock RD, Griffith M, Griffith OL, Adkins DR" title="Neoadjuvant and Adjuvant Pembrolizumab in Resectable Locally Advanced, Human Papillomavirus-Unrelated Head and Neck Cancer: A Multicenter, Phase 2 Trial" journal="Clinical Cancer Research. 2020 Jul 14" doi="10.1158/1078-0432.CCR-20-1695" pmid="32665297" %}
 
@@ -175,8 +170,6 @@ header:
 
 {% include publication authors="Chu S, Wylie TN, Wylie KM, Johnson GC, Skidmore ZL, Fleer M, Griffith OL, Bryan JN" title="A virome sequencing approach to feline oral squamous cell carcinoma to evaluate viral causative factors" journal="Veterinary Microbiology. 2020 Jan;240:108491" doi="10.1016/j.vetmic.2019.108491" pmid="31902496" %}
 
-<h2 data-magellan-destination="2019">2019</h2>
-<a name="2019"></a>
 
 {% include publication authors="Lever J, Jones MR, Danos AM, Krysiak K, Bonakdar M, Grewal JK, Culibrk L, Griffith OL+, Griffith M+, Jones SJM+" title="Text-mining clinically relevant cancer biomarkers for curation into the CIViC database" journal="Genome Medicine. 2019 Dec 03;11(1):78" doi="10.1186/s13073-019-0686-y" pmid="31796060" %}
 
@@ -194,8 +187,6 @@ header:
 
 {%include publication authors="Hundal J, Kiwala S, Feng YY, Liu CJ, Govindan R, Chapman WC, Uppaluri R, Swamidass SJ, Griffith OL, Mardis ER, Griffith M" title="Accounting for proximal variants improves neoantigen prediction" journal="Nature Genetics. 2019 Jan;51(1):175-179" doi="10.1038/s41588-018-0283-9" pmid="30510237" %}
 
-<h2 data-magellan-destination="2018">2018</h2>
-<a name="2018"></a>
 
 {% include publication authors="Ainscough BJ*, Barnell EK*, Ronning P, Campbell KM, Wagner AH, Fehniger TA, Dunn GP, Uppaluri R, Govindan R, Rohan TE, Griffith M, Mardis ER, Swamidass SJ+, Griffith OL+" title="A deep learning approach to automate refinement of somatic variant calling from cancer sequencing data" journal="Nature Genetics. 2018 Dec;50(12):1735-1743" doi="10.1038/s41588-018-0257-y" pmid="30397337" %}
 
@@ -218,8 +209,6 @@ header:
 {% include publication authors="Bartlett NL+, Costello BA, LaPlant BR, Ansell SM, Kuruvilla JG, Reeder CB, Thye LS, Anderson DM, Krysiak K, Ramirez C, Qi J, Siegel BA, Griffith M, Griffith OL, Gomez F*, Fehniger TA*" title="Single-Agent Ibrutinib in Relapsed or Refractory Follicular Lymphoma: A Phase 2 Consortium Trial" journal="Blood. 2018 Jan 11;131(2):182-190" doi="10.1182/blood-2017-09-804641" pmid="29074501" %}
 
 
-<h2 data-magellan-destination="2017">2017</h2>
-<a name="2017"></a>
 
 {% include publication authors="Ma CX, Suman V, Goetz MP, Northfelt DW, Burkard ME, Ademuyiwa F, Naughton MJ, Margenthaler J, Aft R, Gray RJ, Tevaarwerk AJ, Wilke LG, Haddad TC, Moynihan T, Loprenzi C, Hieken T, Barnell EK, Skidmore ZL, Feng YY, Krysiak K, Hoog J, Guo Z, Nehring L, Wisinski KB, Mardis ER, Hagemann IS, Vij K, Sanati S, Al-Kateb H, Griffith OL, Griffith M, Doyle A, Erlichman C, Ellis MJ" title="A Phase II trial of neoadjuvant MK2206, an AKT inhibitor, with anastrozole in clinical stage 2 or 3 PIK3CA mutant ER positive and HER2 negative breast cancer" journal="Clinical Cancer Research. 2017 Nov 15;23(22):6823-6832" doi="10.1158/1078-0432.CCR-17-1260" pmid="28874413" %}
 
@@ -235,8 +224,6 @@ header:
 
 {% include publication authors="Krysiak K, Gomez F, White BS, Matlock M, Miller CA, Trani L, Fronick CC, Fulton RS, Kreisel F, Cashen AF, Carson KR, Berrien-Elliott MM, Bartlett NL, Griffith M+, Griffith OL+, Fehniger TA+" title="Recurrent somatic mutations affecting B-cell receptor signaling pathway genes in follicular lymphoma" journal="Blood. 2017 Jan 26;129(4):473-483" doi="10.1182/blood-2016-07-729954" pmid="28064239" %}
 
-<h2 data-magellan-destination="2016">2016</h2>
-<a name="2016"></a>
 
 {% include publication authors="Zolkind P, Dunn GP, Lin T, Griffith M, Griffith OL, Uppaluri R" title="Neoantigens in immunotherapy and personalized vaccines: Implications for head and neck squamous cell carcinoma" journal="Oral Oncology. 2017 Aug;71:169-176" doi="10.1016/j.oraloncology.2016.09.010" pmid="27751760" %}
 
@@ -263,9 +250,6 @@ header:
 {% include publication authors="Lu C, Riedell P, Miller CA, Hagemann IS, Westervelt P, Ozenberger BA, OLaughlin M, Magrini V, Demeter RT, Duncavage EJ, Griffith M, Griffith OL, Wartman LD" title="A common founding clone with TP53 and PTEN mutations gives rise to a concurrent germ cell tumor and acute megakaryoblastic leukemia" journal="Cold Spring Harbor Molecular Case Studies. 2016 Jan;2(1):a000687" doi="10.1101/mcs.a000687" pmid="27148581" %}
 
 {% include publication authors="Hundal J, Miller CA, Griffith M, Griffith OL, Walker J, Kiwala S, Graubert A, McMichael J, Coffman A, Mardis ER" title="Cancer Immunogenomics: Computational Neoantigen Identification and Vaccine Design" journal="Cold Spring Harb Symp Quant Biol. 2016" doi="10.1101/sqb.2016.81.030726" pmid="28389595" %}
-
-<h2 data-magellan-destination="Older">Older</h2>
-<a name="Older"></a>
 
 {% include publication authors="Juric D, Castel P, Griffith M, Griffith OL, Won HH, Ellis H, Ebbesen SH, Ainscough BJ, Ramu A, Iyer G, Shah RH, Huynh T, Mino-Kenudson M, Sgroi D, Isakoff S, Thabet A, Elamine L, Solit DB, Lowe SW, Quadt C, Peters M, Derti A, Schegel R, Huang A, Mardis ER, Berger MF, Baselga J, Scaltriti M" title="Convergent loss of PTEN leads to clinical resistance to a PI(3)Kα inhibitor" journal="Nature. 2015 Feb" doi="10.1038/nature13948" pmid="25409150" %}
 

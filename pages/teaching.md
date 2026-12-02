@@ -13,9 +13,8 @@ Drs Griffith guest lecture regularly for a number of traditional courses at Wash
 
 ### Upcoming Workshops
 
-1. Canadian Bioinformatics Workshops - [RNA-seq Analysis, Toronto, June 7-9, 2027](https://hub.bioinformatics.ca/en/workshops/cbw/2027-rna-seq-analysis-toronto-on-2027)
-2. Cold Spring Harbor Laboratory - [Advanced Sequencing Technologies & Bioinformatics Analysis, November 8-21, 2026](https://meetings.cshl.edu/courses.aspx?course=C-SEQTEC)
-3. Cancer Research Institute - CRI Bioinformatics Workshop, May 15-20, 2027
+1. Cancer Research Institute - CRI Bioinformatics Workshop, May 15-20, 2027
+2. Canadian Bioinformatics Workshops - [RNA-seq Analysis, Toronto, June 7-9, 2027](https://hub.bioinformatics.ca/en/workshops/cbw/2027-rna-seq-analysis-toronto-on-2027)
 
 ### Past Workshops
 
