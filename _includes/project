@@ -8,7 +8,7 @@
   <div class="row">
     <div class="large-12 columns">
         {% if include.image %}
-           <img src="{{ include.image }}">
+           <img src="{{ include.image }}"{% if include.image_width %} width="{{ include.image_width }}"{% endif %}>
         {% endif %}
     </div>
   </div>
@@ -25,23 +25,23 @@
       <h5>Publication(s):</h5>
       <p>
 
-        {% if include.pmid %}
-          <a href="https://www.ncbi.nlm.nih.gov/pubmed/{{ include.pmid }}">{{ include.citation }}</a><br>
-        {% else %}
-          {{ include.citation }}<br>
-        {% endif %}
-
-        {% if include.pmid2 %}
-          <a href="https://www.ncbi.nlm.nih.gov/pubmed/{{ include.pmid2 }}">{{ include.citation2 }}</a><br>
-        {% else %}
-          {{ include.citation2 }}<br>
-        {% endif %}
-
-        {% if include.pmid3 %}
-          <a href="https://www.ncbi.nlm.nih.gov/pubmed/{{ include.pmid3 }}">{{ include.citation3 }}</a><br>
-        {% else %}
-          {{ include.citation3 }}<br>
-        {% endif %}
+        {% comment %} Supports citation/pmid plus citation2/pmid2 ... citation8/pmid8 {% endcomment %}
+        {% for i in (1..8) %}
+          {% if i == 1 %}
+            {% assign ckey = "citation" %}
+            {% assign pkey = "pmid" %}
+          {% else %}
+            {% assign ckey = "citation" | append: i %}
+            {% assign pkey = "pmid" | append: i %}
+          {% endif %}
+          {% if include[ckey] %}
+            {% if include[pkey] %}
+              <a href="https://pubmed.ncbi.nlm.nih.gov/{{ include[pkey] }}/">{{ include[ckey] }}</a><br>
+            {% else %}
+              {{ include[ckey] }}<br>
+            {% endif %}
+          {% endif %}
+        {% endfor %}
 
       </p>
     </div>
