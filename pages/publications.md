@@ -31,6 +31,12 @@ header:
 <h2 data-magellan-destination="2026">2026</h2>
 <a name="2026"></a>
 
+{% include publication authors="Danos AM, Coffman AC, Kiwala S, McMichael JF, Kuzma K, Saliba J, Seifi M, Reisle C, Grisdale CJ, Khanfar M, Schimmelpfennig LE, Patel NV, Arbesfeld JA, Bratulin A, Cannon MJ, Goar WA, Hendrickson L, Puig JS, Puthawala D, Ritter DI, Stevenson JS, Khashabeh RA, Barfield DR, Basker M, Dupuis JH, Frey C, Golem S, González A, Jain A, Kopp N, Lai SK, Lin WH, Malladi ES, Mehta N, Mir B, Morin RD, Pleasance E, Ridd S, Satgunaseelan L, Shi Z, Sukhanova M, Sylvester DE, Zhu W, King I, Lever J, Raca G, Jones SJM, Krysiak K, Wagner AH, Griffith M, Griffith OL" title="CIViC 2026: expanding cancer variant curation with AI, genome-wide biomarkers, and genomic regions" journal="Nucleic Acids Research" doi="10.1093/nar/gkag1156" pmid="43059394"%}
+
+{% include publication authors="Cannon M, Stevenson JS, Coffman A, Kiwala S, Basu R, Puthawala D, Perry K, Bratulin A, Schimmelpfennig L, McMichael JF, Potter SL, Mardis E, Griffith M, Griffith OL, Wagner AH" title="DGIdb in 2026: an interoperable resource for the druggable genome" journal="Nucleic Acids Research" doi="10.1093/nar/gkag1191" pmid="43053331"%}
+
+{% include publication authors="Kiwala S, Miller CA, Garza JE, Paul AJ, Walker J, Griffith OL, Griffith M" title="VAtools: a Python package for customizable annotation of VCF files" journal="Journal of Open Source Software" doi="10.21105/joss.11303"%}
+
 {% include publication authors="Devarakonda S, Hoang M, Sankararaman S, Skidmore ZL, Herzog BH, Pepin K, McMichael J, Ward JP, Morgensztern D, Waqar SN, Brinker A, Oliver TG, Griffith M, Griffith OL, Govindan R" title="Genomic and transcriptomic features of relapsed small cell lung cancer" journal="Journal of Thoracic Oncology" doi="10.1016/j.jtho.2026.104201" pmid="42749049"%}
 
 {% include publication authors="Zhang Perkins F, Zhang X, Yu YYL, Yang Y, Cullinan D, Singhal K, Parra-Lopez CA, Miller CA, Yan B, Angkeow JW, Li J, Myers NB, Vickery T, Herndon J, Mishra R, Myles S, Sanford D, Jaffee EM, Laheru DA, Wang-Gillam A, Ruzinova MB, Hagemann IS, Davies SR, Fleming TP, Namen S, DeSelm CJ, Li L, Panni RZ, Gao F, Lim KH, Griffith OL, Griffith M, Schreiber RD, Goedegebuure SP, Hawkins WG, Gillanders WE" title="Synthetic long peptide and DNA personalized cancer vaccines induce robust neoantigen-specific T cell responses in pancreatic cancer" journal="Science Advances" doi="10.1126/sciadv.aei1190" pmid="42696575"%}

@@ -58,6 +58,9 @@
           {% if include.citation6 %}
           <br>6. <a href="{{ include.citation_link6 }}">{{ include.citation6 }}</a>
           {% endif %}
+          {% if include.citation7 %}
+          <br>7. <a href="{{ include.citation_link7 }}">{{ include.citation7 }}</a>
+          {% endif %}
  
     </div>
 </div>
